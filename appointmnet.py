@@ -1,1 +1,0 @@
-print("Hospital Appoitment Booking System")
