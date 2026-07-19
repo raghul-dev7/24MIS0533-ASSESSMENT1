@@ -1,3 +1,3 @@
 print("Hospital Management System")
-print("Main Branch Registration")
+print("Patient Registration Module")
 print("Login Feature Added")
